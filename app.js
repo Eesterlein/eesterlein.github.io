@@ -62,9 +62,11 @@
       live: PAGES + 'gunnison-land-attributes-demo/', repo: 'gunnison-land-attributes-demo', glyph: '17,500 parcels, one map'
     },
     {
-      id: 'str', title: 'Gunnison STR Monitor', featured: true, status: 'private', daily: 'Updates itself every Monday · staff use an internal edition', img: 'str.jpg', cats: ['gis', 'apps'],
-      blurb: 'A self-updating dashboard of short-term rentals in unincorporated Gunnison County, built ahead of the county\u2019s 2027 STR licensing program. Every Monday a GitHub Action searches about 300 map tiles across four date windows, filters out hotels, campsites and in-town listings, matches each listing to the nearest parcel with a confidence rating, and tracks new and delisted rentals week to week. The code and data are private: each source is public, but a list matching owners to rentals is not something to publish.',
-      stack: ['Python', 'GeoPandas', 'Web scraping', 'GitHub Actions', 'Leaflet', 'GeoJSON', 'JavaScript'],
+      id: 'str', title: 'Gunnison STR Tracker', featured: true, status: 'live', demoTag: 'Public demo built on public data · not an official county system', img: 'str.jpg', cats: ['gis', 'apps'],
+      blurb: 'Tracks short-term rentals in unincorporated Gunnison County ahead of the county\u2019s 2027 licensing program. Once a month a GitHub Action searches about 300 map tiles across four date windows, reads each listing\u2019s page for bedrooms and license numbers, matches every rental to a parcel with a confidence rating, and tracks new and delisted units. A hosted edition (FastAPI and Docker on DigitalOcean) adds real accounts and private team workspaces: an office can upload its own compliance-vendor export, confirm parcels, load its license list and download mail-merge letters, and only that team sees its data.',
+      stack: ['Python', 'GeoPandas', 'Web scraping', 'GitHub Actions', 'FastAPI', 'Docker', 'Leaflet', 'JavaScript'],
+      live: PAGES + 'gunnison-str-dashboard/', repo: 'gunnison-str-dashboard',
+      demo: { login: 'demo / gunnison-str-2026', label: 'Demo login', note: '' },
       glyph: 'Every rental, matched to a parcel'
     },
     {
